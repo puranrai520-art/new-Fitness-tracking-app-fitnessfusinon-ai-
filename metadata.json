@@ -1,0 +1,8 @@
+{
+  "name": "Fitness Fusion",
+  "description": "A premium, AI-powered fitness tracking application designed to fuse workout tracking, nutrition analysis, and personalized coaching into a single seamless experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
